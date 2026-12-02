@@ -4,6 +4,8 @@ Sistema de chamados de TI full stack: abertura e acompanhamento de chamados com 
 úteis, comentários, anexos, histórico de status, notificações, relatórios exportáveis e controle
 de acesso por papel.
 
+![Dashboard do HelpDesk](docs/prints/dashboard.png)
+
 > Projeto pessoal de portfólio. Os dados do seed são fictícios e servem apenas para demonstração
 > local.
 
@@ -192,12 +194,22 @@ sem antes trocar a senha ou remover a conta. Novos usuários podem se cadastrar 
 
 ## Prints
 
-<!--
-Adicione as imagens em docs/prints/ e substitua esta lista:
-![Dashboard](docs/prints/dashboard.png)
-![Lista de chamados](docs/prints/chamados.png)
-![Detalhes do chamado com SLA](docs/prints/detalhes-chamado.png)
-![Relatórios](docs/prints/relatorios.png)
--->
+Telas com os dados fictícios do seed e alguns chamados de exemplo.
+
+**Dashboard**
+
+![Dashboard com totais, chamados por status e por período](docs/prints/dashboard.png)
+
+**Lista de chamados** — filtros por status, prioridade, setor e SLA
+
+![Lista de chamados com filtros e indicador de SLA](docs/prints/chamados.png)
+
+**Detalhes do chamado** — SLA, responsável, anexos e comentários
+
+![Detalhes de um chamado com SLA, anexos e comentários](docs/prints/detalhes-chamado.png)
+
+**Relatórios** — indicadores, filtros e exportação em PDF e Excel
+
+![Relatórios com indicadores, filtros e gráficos](docs/prints/relatorios.png)
 
 _Em breve: dashboard, lista de chamados, detalhes do chamado com SLA e relatórios._
